@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Life Admin needs camera access to photograph documents and receipts.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Life Admin needs photo library access to attach document images.</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Life Admin uses Face ID to protect your document vault.</string>
+</dict>
+</plist>

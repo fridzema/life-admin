@@ -1,0 +1,472 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
+		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
+		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7DE28F2FDE8093BBC78B8D60 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 17B5464268177D060D1AAC50 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 66FB127D2BDAD762EE965E04;
+			remoteInfo = LifeAdmin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		36241B686684406A4CAEBCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		56A0131F6F0B756227016782 /* LifeAdminTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LifeAdminTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		76CADFF1EE2CD49EFC460C73 /* LifeAdmin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeAdmin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAdminApp.swift; sourceTree = "<group>"; };
+		B8044142CC8EC5D276814E6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1D7F5210FBB7A428CBF4D624 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		42C8C7EE49963234CEF78B58 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				738B98ADB69884508A2029D5 /* Components */,
+				B42A3959A9D75A4E9283A5AE /* Dashboard */,
+				6E8FEA589340E64F97B2A245 /* Obligations */,
+				C4D4CE372064660D1B8B1711 /* Settings */,
+				F158DA85767E1054B4EA0CB4 /* Vault */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6E8FEA589340E64F97B2A245 /* Obligations */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Obligations;
+			sourceTree = "<group>";
+		};
+		738B98ADB69884508A2029D5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AE89A8E7119E32D28B8DB69A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B42A3959A9D75A4E9283A5AE /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		C4D4CE372064660D1B8B1711 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CB95486D919992A2006822C7 = {
+			isa = PBXGroup;
+			children = (
+				F5DE703487E553AE1CED38B0 /* LifeAdmin */,
+				E44D0E0292DF422B4429AB12 /* LifeAdminTests */,
+				DA4ED58129A344CF0260F5CA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DA4ED58129A344CF0260F5CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				76CADFF1EE2CD49EFC460C73 /* LifeAdmin.app */,
+				56A0131F6F0B756227016782 /* LifeAdminTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E44D0E0292DF422B4429AB12 /* LifeAdminTests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = LifeAdminTests;
+			sourceTree = "<group>";
+		};
+		F158DA85767E1054B4EA0CB4 /* Vault */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Vault;
+			sourceTree = "<group>";
+		};
+		F5DE703487E553AE1CED38B0 /* LifeAdmin */ = {
+			isa = PBXGroup;
+			children = (
+				51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */,
+				B8044142CC8EC5D276814E6C /* ContentView.swift */,
+				36241B686684406A4CAEBCA4 /* Info.plist */,
+				E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */,
+				7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */,
+				AE89A8E7119E32D28B8DB69A /* Models */,
+				1D7F5210FBB7A428CBF4D624 /* Services */,
+				42C8C7EE49963234CEF78B58 /* Views */,
+			);
+			path = LifeAdmin;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6411E638DF74AC3FFC8C6A24 /* LifeAdminTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BD0450519FB57AFBDBE71B9 /* Build configuration list for PBXNativeTarget "LifeAdminTests" */;
+			buildPhases = (
+				E5B54B0ECAE626B7B393FC92 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1045660387ACBD5ECEF82013 /* PBXTargetDependency */,
+			);
+			name = LifeAdminTests;
+			packageProductDependencies = (
+			);
+			productName = LifeAdminTests;
+			productReference = 56A0131F6F0B756227016782 /* LifeAdminTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		66FB127D2BDAD762EE965E04 /* LifeAdmin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69270D31A1F0684C8C25A25B /* Build configuration list for PBXNativeTarget "LifeAdmin" */;
+			buildPhases = (
+				0784C63A959752CC21D3DC6C /* Sources */,
+				E7961E0C96026521AB8A2159 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LifeAdmin;
+			packageProductDependencies = (
+			);
+			productName = LifeAdmin;
+			productReference = 76CADFF1EE2CD49EFC460C73 /* LifeAdmin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		17B5464268177D060D1AAC50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6411E638DF74AC3FFC8C6A24 = {
+						DevelopmentTeam = "";
+					};
+					66FB127D2BDAD762EE965E04 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = B86A1727CAE00B340D10B238 /* Build configuration list for PBXProject "LifeAdmin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CB95486D919992A2006822C7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				66FB127D2BDAD762EE965E04 /* LifeAdmin */,
+				6411E638DF74AC3FFC8C6A24 /* LifeAdminTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E7961E0C96026521AB8A2159 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0784C63A959752CC21D3DC6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */,
+				BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5B54B0ECAE626B7B393FC92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1045660387ACBD5ECEF82013 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 66FB127D2BDAD762EE965E04 /* LifeAdmin */;
+			targetProxy = 7DE28F2FDE8093BBC78B8D60 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36DDFEE1B491F6B836ED25FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LifeAdmin/LifeAdmin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LifeAdmin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifeadmin.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3CBEF0B6B201E2B2346C7D7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifeadmin.LifeAdminTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LifeAdmin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LifeAdmin";
+			};
+			name = Debug;
+		};
+		42D059E52E3E3CAEFE0A133B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LifeAdmin/LifeAdmin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LifeAdmin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifeadmin.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7C56BC94D9DD1695B768C028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		D847D2C6404897C765C66144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		E3FBB1C2EE39E527BDE6B8E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lifeadmin.LifeAdminTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LifeAdmin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LifeAdmin";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BD0450519FB57AFBDBE71B9 /* Build configuration list for PBXNativeTarget "LifeAdminTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CBEF0B6B201E2B2346C7D7E /* Debug */,
+				E3FBB1C2EE39E527BDE6B8E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69270D31A1F0684C8C25A25B /* Build configuration list for PBXNativeTarget "LifeAdmin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42D059E52E3E3CAEFE0A133B /* Debug */,
+				36DDFEE1B491F6B836ED25FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B86A1727CAE00B340D10B238 /* Build configuration list for PBXProject "LifeAdmin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D847D2C6404897C765C66144 /* Debug */,
+				7C56BC94D9DD1695B768C028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 17B5464268177D060D1AAC50 /* Project object */;
+}
