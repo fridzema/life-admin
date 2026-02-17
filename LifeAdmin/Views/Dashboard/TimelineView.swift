@@ -105,7 +105,9 @@ struct TimelineView: View {
                     }
                 }
                 .listStyle(.plain)
+                .refreshable { }
             }
         }
+        .animation(.default, value: segment)
     }
 }
