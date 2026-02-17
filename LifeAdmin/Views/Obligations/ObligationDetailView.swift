@@ -109,9 +109,11 @@ struct ObligationDetailView: View {
             if !obligation.isCompleted {
                 Section {
                     Button {
-                        let generator = UIImpactFeedbackGenerator(style: .medium)
-                        generator.impactOccurred()
-                        RecurrenceService.completeObligation(obligation)
+                        let generator = UINotificationFeedbackGenerator()
+                        generator.notificationOccurred(.success)
+                        withAnimation {
+                            RecurrenceService.completeObligation(obligation)
+                        }
                         NotificationService.scheduleNotifications(for: obligation)
                     } label: {
                         Label("Mark as Complete", systemImage: "checkmark.circle")
