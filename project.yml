@@ -17,8 +17,11 @@ targets:
       - LifeAdmin
     settings:
       base:
-        INFOPLIST_FILE: LifeAdmin/Info.plist
+        GENERATE_INFOPLIST_FILE: "YES"
         PRODUCT_BUNDLE_IDENTIFIER: com.lifeadmin.app
+        INFOPLIST_KEY_NSCameraUsageDescription: "Life Admin needs camera access to photograph documents and receipts."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Life Admin needs photo library access to attach document images."
+        INFOPLIST_KEY_NSFaceIDUsageDescription: "Life Admin uses Face ID to protect your document vault."
         CODE_SIGN_ENTITLEMENTS: LifeAdmin/LifeAdmin.entitlements
     entitlements:
       path: LifeAdmin/LifeAdmin.entitlements

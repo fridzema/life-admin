@@ -54,7 +54,6 @@
 		2194A07D02F601A3DC0F6F64 /* VaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultView.swift; sourceTree = "<group>"; };
 		2962AD650965207BFB53CE36 /* Attachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachment.swift; sourceTree = "<group>"; };
 		2A1E844A22DD11ABD10A0205 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
-		36241B686684406A4CAEBCA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		56A0131F6F0B756227016782 /* LifeAdminTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LifeAdminTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		58157BE5297EE628425E8157 /* ObligationModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationModelTests.swift; sourceTree = "<group>"; };
@@ -205,7 +204,6 @@
 			children = (
 				51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */,
 				B8044142CC8EC5D276814E6C /* ContentView.swift */,
-				36241B686684406A4CAEBCA4 /* Info.plist */,
 				E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */,
 				7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */,
 				AE89A8E7119E32D28B8DB69A /* Models */,
@@ -363,7 +361,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LifeAdmin/LifeAdmin.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				INFOPLIST_FILE = LifeAdmin/Info.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Life Admin needs camera access to photograph documents and receipts.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Life Admin uses Face ID to protect your document vault.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Life Admin needs photo library access to attach document images.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -397,7 +398,10 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LifeAdmin/LifeAdmin.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				INFOPLIST_FILE = LifeAdmin/Info.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Life Admin needs camera access to photograph documents and receipts.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Life Admin uses Face ID to protect your document vault.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Life Admin needs photo library access to attach document images.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
