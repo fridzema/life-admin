@@ -20,6 +20,7 @@
 		7BCE9328488CA43BAB2EF0E2 /* RecurrenceServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682ED6039B9AD6CA3BEB67D1 /* RecurrenceServiceTests.swift */; };
 		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
 		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
+		A3A515669D1C884E342724C3 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D3F05D5BA894457FF36DAF /* BiometricService.swift */; };
 		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
 		C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */; };
 /* End PBXBuildFile section */
@@ -53,6 +54,7 @@
 		CC6487027652D3600878B765 /* AttachmentServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentServiceTests.swift; sourceTree = "<group>"; };
 		E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceTests.swift; sourceTree = "<group>"; };
 		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
+		E9D3F05D5BA894457FF36DAF /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
 		F86F5677B222AA4CB25A17C3 /* ObligationCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationCategory.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -61,6 +63,7 @@
 			isa = PBXGroup;
 			children = (
 				CC54939CA0F9C4859A96067A /* AttachmentService.swift */,
+				E9D3F05D5BA894457FF36DAF /* BiometricService.swift */,
 				2A1E844A22DD11ABD10A0205 /* NotificationService.swift */,
 				7331454A33772B1EA710275D /* RecurrenceService.swift */,
 			);
@@ -264,6 +267,7 @@
 			files = (
 				559883309249342A22212A74 /* Attachment.swift in Sources */,
 				4BB4DB4437B4F6D54E113FCD /* AttachmentService.swift in Sources */,
+				A3A515669D1C884E342724C3 /* BiometricService.swift in Sources */,
 				0A2ECF184402B57AE31164D9 /* CompletionRecord.swift in Sources */,
 				974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */,
 				BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */,
