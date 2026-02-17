@@ -7,9 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0023193809DB32693D0D838B /* ObligationCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86F5677B222AA4CB25A17C3 /* ObligationCategory.swift */; };
 		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
 		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
 		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
+		C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,8 +30,10 @@
 		56A0131F6F0B756227016782 /* LifeAdminTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LifeAdminTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		76CADFF1EE2CD49EFC460C73 /* LifeAdmin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeAdmin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAdminApp.swift; sourceTree = "<group>"; };
+		8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceRule.swift; sourceTree = "<group>"; };
 		B8044142CC8EC5D276814E6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
+		F86F5677B222AA4CB25A17C3 /* ObligationCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationCategory.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -69,6 +73,8 @@
 		AE89A8E7119E32D28B8DB69A /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				F86F5677B222AA4CB25A17C3 /* ObligationCategory.swift */,
+				8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -228,6 +234,8 @@
 			files = (
 				974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */,
 				BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */,
+				0023193809DB32693D0D838B /* ObligationCategory.swift in Sources */,
+				C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
