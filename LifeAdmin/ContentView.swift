@@ -2,10 +2,33 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        Text("Life Admin")
+        TabView {
+            NavigationStack {
+                DashboardView()
+            }
+            .tabItem {
+                Label("Dashboard", systemImage: "square.grid.2x2")
+            }
+
+            NavigationStack {
+                ObligationListView()
+            }
+            .tabItem {
+                Label("Obligations", systemImage: "list.bullet")
+            }
+
+            NavigationStack {
+                VaultView()
+            }
+            .tabItem {
+                Label("Vault", systemImage: "lock.doc")
+            }
+        }
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: Obligation.self, inMemory: true)
+        .environment(BiometricService())
 }
