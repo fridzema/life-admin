@@ -27,7 +27,8 @@ enum NotificationService {
             let content = makeContent(
                 title: obligation.title,
                 category: obligation.category,
-                daysUntilDue: offset
+                daysUntilDue: offset,
+                obligationID: obligation.id
             )
 
             let id = notificationID(for: obligation.id, offset: offset)
@@ -53,7 +54,8 @@ enum NotificationService {
     static func makeContent(
         title: String,
         category: ObligationCategory,
-        daysUntilDue: Int
+        daysUntilDue: Int,
+        obligationID: UUID? = nil
     ) -> UNMutableNotificationContent {
         let content = UNMutableNotificationContent()
         content.title = title
@@ -63,6 +65,9 @@ enum NotificationService {
             content.body = "Due in \(daysUntilDue) days — \(category.displayName)"
         }
         content.sound = .default
+        if let obligationID {
+            content.userInfo = ["obligationID": obligationID.uuidString]
+        }
         return content
     }
 

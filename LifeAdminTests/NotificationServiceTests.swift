@@ -44,4 +44,16 @@ final class NotificationServiceTests: XCTestCase {
 
         XCTAssertNil(trigger)
     }
+
+    func testNotificationContentIncludesObligationID() {
+        let obligationID = UUID()
+        let content = NotificationService.makeContent(
+            title: "Test",
+            category: .insurance,
+            daysUntilDue: 7,
+            obligationID: obligationID
+        )
+
+        XCTAssertEqual(content.userInfo["obligationID"] as? String, obligationID.uuidString)
+    }
 }
