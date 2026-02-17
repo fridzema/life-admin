@@ -14,7 +14,9 @@
 		1B86C05A307BBED7E425E748 /* ObligationModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58157BE5297EE628425E8157 /* ObligationModelTests.swift */; };
 		26411E8D84934D926E230D1B /* Obligation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC99131CDE8A2B2B020055B /* Obligation.swift */; };
 		2AFD2A86141D5583F88E742D /* NotificationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */; };
+		4BB4DB4437B4F6D54E113FCD /* AttachmentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC54939CA0F9C4859A96067A /* AttachmentService.swift */; };
 		559883309249342A22212A74 /* Attachment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2962AD650965207BFB53CE36 /* Attachment.swift */; };
+		787D520836FA87A97DAF64EE /* AttachmentServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6487027652D3600878B765 /* AttachmentServiceTests.swift */; };
 		7BCE9328488CA43BAB2EF0E2 /* RecurrenceServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682ED6039B9AD6CA3BEB67D1 /* RecurrenceServiceTests.swift */; };
 		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
 		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
@@ -47,6 +49,8 @@
 		B60B5374FBA7943E79A3D81B /* CompletionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletionRecord.swift; sourceTree = "<group>"; };
 		B8044142CC8EC5D276814E6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BFC99131CDE8A2B2B020055B /* Obligation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Obligation.swift; sourceTree = "<group>"; };
+		CC54939CA0F9C4859A96067A /* AttachmentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentService.swift; sourceTree = "<group>"; };
+		CC6487027652D3600878B765 /* AttachmentServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentServiceTests.swift; sourceTree = "<group>"; };
 		E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceTests.swift; sourceTree = "<group>"; };
 		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
 		F86F5677B222AA4CB25A17C3 /* ObligationCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationCategory.swift; sourceTree = "<group>"; };
@@ -56,6 +60,7 @@
 		1D7F5210FBB7A428CBF4D624 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				CC54939CA0F9C4859A96067A /* AttachmentService.swift */,
 				2A1E844A22DD11ABD10A0205 /* NotificationService.swift */,
 				7331454A33772B1EA710275D /* RecurrenceService.swift */,
 			);
@@ -135,6 +140,7 @@
 		E44D0E0292DF422B4429AB12 /* LifeAdminTests */ = {
 			isa = PBXGroup;
 			children = (
+				CC6487027652D3600878B765 /* AttachmentServiceTests.swift */,
 				E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */,
 				58157BE5297EE628425E8157 /* ObligationModelTests.swift */,
 				682ED6039B9AD6CA3BEB67D1 /* RecurrenceServiceTests.swift */,
@@ -257,6 +263,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				559883309249342A22212A74 /* Attachment.swift in Sources */,
+				4BB4DB4437B4F6D54E113FCD /* AttachmentService.swift in Sources */,
 				0A2ECF184402B57AE31164D9 /* CompletionRecord.swift in Sources */,
 				974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */,
 				BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */,
@@ -272,6 +279,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				787D520836FA87A97DAF64EE /* AttachmentServiceTests.swift in Sources */,
 				2AFD2A86141D5583F88E742D /* NotificationServiceTests.swift in Sources */,
 				1B86C05A307BBED7E425E748 /* ObligationModelTests.swift in Sources */,
 				7BCE9328488CA43BAB2EF0E2 /* RecurrenceServiceTests.swift in Sources */,
