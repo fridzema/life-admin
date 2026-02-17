@@ -11,6 +11,7 @@
 		0120BD86B8678F8EE291A94B /* RecurrenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7331454A33772B1EA710275D /* RecurrenceService.swift */; };
 		0409CDADB6227E7CCB496672 /* AdminLoadCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A539513DC7797790718531 /* AdminLoadCard.swift */; };
 		0A2ECF184402B57AE31164D9 /* CompletionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B60B5374FBA7943E79A3D81B /* CompletionRecord.swift */; };
+		0B323AF564B78FE348DAB805 /* NavigationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD80288A887D17410DA48376 /* NavigationCoordinator.swift */; };
 		0FC76EA5A4A3C1776D381A16 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1E844A22DD11ABD10A0205 /* NotificationService.swift */; };
 		1B86C05A307BBED7E425E748 /* ObligationModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58157BE5297EE628425E8157 /* ObligationModelTests.swift */; };
 		26411E8D84934D926E230D1B /* Obligation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC99131CDE8A2B2B020055B /* Obligation.swift */; };
@@ -27,6 +28,8 @@
 		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
 		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
 		A3A515669D1C884E342724C3 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D3F05D5BA894457FF36DAF /* BiometricService.swift */; };
+		AAE7FD1A8A2E7E1760B53AB8 /* OnboardingPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7BEC4EC7041F2671EF2552 /* OnboardingPageView.swift */; };
+		B0E33F7BC0F379B99B1FBF1E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CEA00BE8181AD9C00CA182A /* OnboardingView.swift */; };
 		B98A73192D0D060E5EEF1BF8 /* ObligationRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80B0B64F84D114DA332D2662 /* ObligationRowView.swift */; };
 		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
 		C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */; };
@@ -54,6 +57,7 @@
 		2194A07D02F601A3DC0F6F64 /* VaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultView.swift; sourceTree = "<group>"; };
 		2962AD650965207BFB53CE36 /* Attachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachment.swift; sourceTree = "<group>"; };
 		2A1E844A22DD11ABD10A0205 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		4CEA00BE8181AD9C00CA182A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		56A0131F6F0B756227016782 /* LifeAdminTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LifeAdminTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		58157BE5297EE628425E8157 /* ObligationModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationModelTests.swift; sourceTree = "<group>"; };
@@ -73,12 +77,14 @@
 		A7E4FC92C9357B65A12EBF25 /* AttachmentGridItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentGridItem.swift; sourceTree = "<group>"; };
 		B60B5374FBA7943E79A3D81B /* CompletionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletionRecord.swift; sourceTree = "<group>"; };
 		B8044142CC8EC5D276814E6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BC7BEC4EC7041F2671EF2552 /* OnboardingPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageView.swift; sourceTree = "<group>"; };
 		BFC99131CDE8A2B2B020055B /* Obligation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Obligation.swift; sourceTree = "<group>"; };
 		CC54939CA0F9C4859A96067A /* AttachmentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentService.swift; sourceTree = "<group>"; };
 		CC6487027652D3600878B765 /* AttachmentServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentServiceTests.swift; sourceTree = "<group>"; };
 		CE001B68A90B4753ED8972AF /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
 		D44766F0E6AF110597F8AC76 /* MonthGroupHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthGroupHeader.swift; sourceTree = "<group>"; };
 		D8E39CC1F8B232BB4DA57589 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DD80288A887D17410DA48376 /* NavigationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationCoordinator.swift; sourceTree = "<group>"; };
 		E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceTests.swift; sourceTree = "<group>"; };
 		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
 		E9D3F05D5BA894457FF36DAF /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
@@ -103,6 +109,7 @@
 				738B98ADB69884508A2029D5 /* Components */,
 				B42A3959A9D75A4E9283A5AE /* Dashboard */,
 				6E8FEA589340E64F97B2A245 /* Obligations */,
+				DF362A457667A6D3FDF5CB12 /* Onboarding */,
 				C4D4CE372064660D1B8B1711 /* Settings */,
 				F158DA85767E1054B4EA0CB4 /* Vault */,
 			);
@@ -179,6 +186,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		DF362A457667A6D3FDF5CB12 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				BC7BEC4EC7041F2671EF2552 /* OnboardingPageView.swift */,
+				4CEA00BE8181AD9C00CA182A /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
 		E44D0E0292DF422B4429AB12 /* LifeAdminTests */ = {
 			isa = PBXGroup;
 			children = (
@@ -206,6 +222,7 @@
 				B8044142CC8EC5D276814E6C /* ContentView.swift */,
 				E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */,
 				7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */,
+				DD80288A887D17410DA48376 /* NavigationCoordinator.swift */,
 				AE89A8E7119E32D28B8DB69A /* Models */,
 				1D7F5210FBB7A428CBF4D624 /* Services */,
 				42C8C7EE49963234CEF78B58 /* Views */,
@@ -317,6 +334,7 @@
 				77A891DD7382A7311A09B748 /* DashboardView.swift in Sources */,
 				BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */,
 				5EAD8384FF3B04D46B1B322A /* MonthGroupHeader.swift in Sources */,
+				0B323AF564B78FE348DAB805 /* NavigationCoordinator.swift in Sources */,
 				0FC76EA5A4A3C1776D381A16 /* NotificationService.swift in Sources */,
 				26411E8D84934D926E230D1B /* Obligation.swift in Sources */,
 				0023193809DB32693D0D838B /* ObligationCategory.swift in Sources */,
@@ -325,6 +343,8 @@
 				6D057537A0097B71CE9959EC /* ObligationListView.swift in Sources */,
 				B98A73192D0D060E5EEF1BF8 /* ObligationRowView.swift in Sources */,
 				DC5937EDBCC71DDE88575D61 /* ObligationTimelineCard.swift in Sources */,
+				AAE7FD1A8A2E7E1760B53AB8 /* OnboardingPageView.swift in Sources */,
+				B0E33F7BC0F379B99B1FBF1E /* OnboardingView.swift in Sources */,
 				C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */,
 				0120BD86B8678F8EE291A94B /* RecurrenceService.swift in Sources */,
 				E140F44B835951E8B9EB937E /* SettingsView.swift in Sources */,
