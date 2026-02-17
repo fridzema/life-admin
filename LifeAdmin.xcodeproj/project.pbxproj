@@ -25,9 +25,12 @@
 		85E48FB61D6AD7DBE1FE7FB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51CEC5C18A38A8E6DB8B01F4 /* Assets.xcassets */; };
 		974C0C42F936EA0FF2B3A719 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8044142CC8EC5D276814E6C /* ContentView.swift */; };
 		A3A515669D1C884E342724C3 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D3F05D5BA894457FF36DAF /* BiometricService.swift */; };
+		B98A73192D0D060E5EEF1BF8 /* ObligationRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80B0B64F84D114DA332D2662 /* ObligationRowView.swift */; };
 		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
 		C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */; };
 		CD8993AA5E44D85A2D38CF81 /* VaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2194A07D02F601A3DC0F6F64 /* VaultView.swift */; };
+		D63D4FC9556B3C92F2C31E07 /* ObligationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD986FD69833A88782DCD82 /* ObligationEditorView.swift */; };
+		E94BF000B1BFB8A381608AFD /* ObligationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71583E4E11E2C2773E49D355 /* ObligationDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -50,10 +53,13 @@
 		58157BE5297EE628425E8157 /* ObligationModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationModelTests.swift; sourceTree = "<group>"; };
 		6757F53EB8C9BEDC8FAB9815 /* CategoryBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBadge.swift; sourceTree = "<group>"; };
 		682ED6039B9AD6CA3BEB67D1 /* RecurrenceServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceServiceTests.swift; sourceTree = "<group>"; };
+		71583E4E11E2C2773E49D355 /* ObligationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationDetailView.swift; sourceTree = "<group>"; };
 		716340AAE604C5C96715E2AE /* ObligationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationListView.swift; sourceTree = "<group>"; };
 		7331454A33772B1EA710275D /* RecurrenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceService.swift; sourceTree = "<group>"; };
 		76CADFF1EE2CD49EFC460C73 /* LifeAdmin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LifeAdmin.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAdminApp.swift; sourceTree = "<group>"; };
+		7AD986FD69833A88782DCD82 /* ObligationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationEditorView.swift; sourceTree = "<group>"; };
+		80B0B64F84D114DA332D2662 /* ObligationRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationRowView.swift; sourceTree = "<group>"; };
 		8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecurrenceRule.swift; sourceTree = "<group>"; };
 		8FDA9AE085FF5A6D9E5813C3 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		9A171DA745872407C05B541B /* CostLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostLabel.swift; sourceTree = "<group>"; };
@@ -95,7 +101,10 @@
 		6E8FEA589340E64F97B2A245 /* Obligations */ = {
 			isa = PBXGroup;
 			children = (
+				71583E4E11E2C2773E49D355 /* ObligationDetailView.swift */,
+				7AD986FD69833A88782DCD82 /* ObligationEditorView.swift */,
 				716340AAE604C5C96715E2AE /* ObligationListView.swift */,
+				80B0B64F84D114DA332D2662 /* ObligationRowView.swift */,
 			);
 			path = Obligations;
 			sourceTree = "<group>";
@@ -292,7 +301,10 @@
 				0FC76EA5A4A3C1776D381A16 /* NotificationService.swift in Sources */,
 				26411E8D84934D926E230D1B /* Obligation.swift in Sources */,
 				0023193809DB32693D0D838B /* ObligationCategory.swift in Sources */,
+				E94BF000B1BFB8A381608AFD /* ObligationDetailView.swift in Sources */,
+				D63D4FC9556B3C92F2C31E07 /* ObligationEditorView.swift in Sources */,
 				6D057537A0097B71CE9959EC /* ObligationListView.swift in Sources */,
+				B98A73192D0D060E5EEF1BF8 /* ObligationRowView.swift in Sources */,
 				C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */,
 				0120BD86B8678F8EE291A94B /* RecurrenceService.swift in Sources */,
 				CD8993AA5E44D85A2D38CF81 /* VaultView.swift in Sources */,
