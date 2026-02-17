@@ -22,6 +22,7 @@ targets:
         INFOPLIST_KEY_NSCameraUsageDescription: "Life Admin needs camera access to photograph documents and receipts."
         INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Life Admin needs photo library access to attach document images."
         INFOPLIST_KEY_NSFaceIDUsageDescription: "Life Admin uses Face ID to protect your document vault."
+        INFOPLIST_KEY_UIBackgroundModes: "remote-notification"
         CODE_SIGN_ENTITLEMENTS: LifeAdmin/LifeAdmin.entitlements
     entitlements:
       path: LifeAdmin/LifeAdmin.entitlements

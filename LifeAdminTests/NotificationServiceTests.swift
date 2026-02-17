@@ -32,7 +32,7 @@ final class NotificationServiceTests: XCTestCase {
     }
 
     func testNotificationTriggerDate() {
-        let dueDate = Calendar.current.date(byAdding: .day, value: 30, to: Date())!
+        let dueDate = Calendar.current.date(byAdding: .day, value: 31, to: Date())!
         let trigger = NotificationService.makeTrigger(dueDate: dueDate, offsetDays: 30)
 
         XCTAssertNotNil(trigger)

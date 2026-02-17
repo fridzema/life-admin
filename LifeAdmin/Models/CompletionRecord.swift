@@ -3,9 +3,9 @@ import SwiftData
 
 @Model
 final class CompletionRecord {
-    var id: UUID
-    var completedAt: Date
-    var dueDate: Date
+    var id: UUID = UUID()
+    var completedAt: Date = Date()
+    var dueDate: Date = Date()
     var note: String?
     var obligation: Obligation?
 

@@ -70,8 +70,8 @@ struct ObligationEditorView: View {
                 }
 
                 Section("Attachments") {
-                    if let obligation, !obligation.attachments.isEmpty {
-                        ForEach(obligation.attachments) { attachment in
+                    if let obligation, !(obligation.attachments ?? []).isEmpty {
+                        ForEach(obligation.attachments ?? []) { attachment in
                             Label(attachment.fileName, systemImage: attachment.fileType == "pdf" ? "doc.fill" : "photo.fill")
                         }
                     }
@@ -183,7 +183,11 @@ struct ObligationEditorView: View {
                 storedPath: storedPath
             )
             attachment.obligation = obligation
-            obligation.attachments.append(attachment)
+            if obligation.attachments != nil {
+                obligation.attachments!.append(attachment)
+            } else {
+                obligation.attachments = [attachment]
+            }
             modelContext.insert(attachment)
         } catch {
             // File import failed silently for MVP
@@ -208,7 +212,11 @@ struct ObligationEditorView: View {
                         storedPath: storedPath
                     )
                     attachment.obligation = obligation
-                    obligation.attachments.append(attachment)
+                    if obligation.attachments != nil {
+                        obligation.attachments!.append(attachment)
+                    } else {
+                        obligation.attachments = [attachment]
+                    }
                     modelContext.insert(attachment)
                 } catch {
                     // Photo import failed silently for MVP

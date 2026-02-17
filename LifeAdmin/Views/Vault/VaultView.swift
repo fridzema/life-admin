@@ -11,7 +11,7 @@ struct VaultView: View {
         var result: [ObligationCategory: [(Attachment, String)]] = [:]
 
         for obligation in obligations {
-            for attachment in obligation.attachments {
+            for attachment in obligation.attachments ?? [] {
                 result[obligation.category, default: []].append((attachment, obligation.title))
             }
         }
@@ -22,7 +22,7 @@ struct VaultView: View {
     }
 
     private var hasAnyAttachments: Bool {
-        obligations.contains { !$0.attachments.isEmpty }
+        obligations.contains { !($0.attachments ?? []).isEmpty }
     }
 
     var body: some View {

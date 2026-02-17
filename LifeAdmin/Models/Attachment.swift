@@ -3,10 +3,10 @@ import SwiftData
 
 @Model
 final class Attachment {
-    var id: UUID
-    var fileName: String
-    var fileType: String
-    var storedPath: String
+    var id: UUID = UUID()
+    var fileName: String = ""
+    var fileType: String = ""
+    var storedPath: String = ""
     var obligation: Obligation?
 
     init(fileName: String, fileType: String, storedPath: String) {

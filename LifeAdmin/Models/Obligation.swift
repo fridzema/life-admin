@@ -3,22 +3,22 @@ import SwiftData
 
 @Model
 final class Obligation {
-    var id: UUID
-    var title: String
-    var category: ObligationCategory
-    var dueDate: Date
+    var id: UUID = UUID()
+    var title: String = ""
+    var category: ObligationCategory = ObligationCategory.subscription
+    var dueDate: Date = Date()
     var recurrenceRule: RecurrenceRule?
     var cost: Decimal?
     var notes: String?
-    var reminderOffsets: [Int]
-    var isCompleted: Bool
-    var createdAt: Date
+    var reminderOffsets: [Int] = [30, 7, 1]
+    var isCompleted: Bool = false
+    var createdAt: Date = Date()
 
     @Relationship(deleteRule: .cascade, inverse: \Attachment.obligation)
-    var attachments: [Attachment]
+    var attachments: [Attachment]?
 
     @Relationship(deleteRule: .cascade, inverse: \CompletionRecord.obligation)
-    var completionRecords: [CompletionRecord]
+    var completionRecords: [CompletionRecord]?
 
     init(
         title: String,

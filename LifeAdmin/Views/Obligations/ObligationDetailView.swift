@@ -68,9 +68,9 @@ struct ObligationDetailView: View {
                 }
             }
 
-            if !obligation.attachments.isEmpty {
+            if !(obligation.attachments ?? []).isEmpty {
                 Section("Attachments") {
-                    ForEach(obligation.attachments) { attachment in
+                    ForEach(obligation.attachments ?? []) { attachment in
                         Button {
                             previewURL = AttachmentService.fileURL(for: attachment.storedPath)
                         } label: {
@@ -80,9 +80,9 @@ struct ObligationDetailView: View {
                 }
             }
 
-            if !obligation.completionRecords.isEmpty {
+            if !(obligation.completionRecords ?? []).isEmpty {
                 Section("History") {
-                    ForEach(obligation.completionRecords.sorted(by: { $0.completedAt > $1.completedAt })) { record in
+                    ForEach((obligation.completionRecords ?? []).sorted(by: { $0.completedAt > $1.completedAt })) { record in
                         VStack(alignment: .leading, spacing: 2) {
                             HStack {
                                 Text("Completed")

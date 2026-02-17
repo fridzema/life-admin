@@ -34,9 +34,9 @@ final class RecurrenceServiceTests: XCTestCase {
         RecurrenceService.completeObligation(obligation, note: "Paid")
 
         XCTAssertFalse(obligation.isCompleted)
-        XCTAssertEqual(obligation.completionRecords.count, 1)
-        XCTAssertEqual(obligation.completionRecords.first?.dueDate, dueDate)
-        XCTAssertEqual(obligation.completionRecords.first?.note, "Paid")
+        XCTAssertEqual(obligation.completionRecords?.count, 1)
+        XCTAssertEqual(obligation.completionRecords?.first?.dueDate, dueDate)
+        XCTAssertEqual(obligation.completionRecords?.first?.note, "Paid")
 
         let expectedNext = makeDate(year: 2026, month: 4, day: 15)
         XCTAssertEqual(
@@ -77,7 +77,7 @@ final class RecurrenceServiceTests: XCTestCase {
 
         XCTAssertTrue(obligation.isCompleted)
         XCTAssertEqual(obligation.dueDate, originalDate)
-        XCTAssertEqual(obligation.completionRecords.count, 1)
+        XCTAssertEqual(obligation.completionRecords?.count, 1)
     }
 
     func testCompleteCustomIntervalObligation() {

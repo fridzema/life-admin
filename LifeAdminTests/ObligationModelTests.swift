@@ -36,8 +36,8 @@ final class ObligationModelTests: XCTestCase {
         XCTAssertEqual(obligation.category, .car)
         XCTAssertFalse(obligation.isCompleted)
         XCTAssertEqual(obligation.reminderOffsets, [30, 7, 1])
-        XCTAssertTrue(obligation.attachments.isEmpty)
-        XCTAssertTrue(obligation.completionRecords.isEmpty)
+        XCTAssertTrue((obligation.attachments ?? []).isEmpty)
+        XCTAssertTrue((obligation.completionRecords ?? []).isEmpty)
     }
 
     func testObligationWithOptionalFields() {
@@ -69,11 +69,15 @@ final class ObligationModelTests: XCTestCase {
             note: "Paid via bank transfer"
         )
         record.obligation = obligation
-        obligation.completionRecords.append(record)
+        if obligation.completionRecords != nil {
+            obligation.completionRecords!.append(record)
+        } else {
+            obligation.completionRecords = [record]
+        }
         context.insert(record)
 
-        XCTAssertEqual(obligation.completionRecords.count, 1)
-        XCTAssertEqual(obligation.completionRecords.first?.note, "Paid via bank transfer")
+        XCTAssertEqual(obligation.completionRecords?.count, 1)
+        XCTAssertEqual(obligation.completionRecords?.first?.note, "Paid via bank transfer")
     }
 
     func testAttachmentRelationship() {
@@ -90,10 +94,14 @@ final class ObligationModelTests: XCTestCase {
             storedPath: "attachments/\(obligation.id.uuidString)/policy.pdf"
         )
         attachment.obligation = obligation
-        obligation.attachments.append(attachment)
+        if obligation.attachments != nil {
+            obligation.attachments!.append(attachment)
+        } else {
+            obligation.attachments = [attachment]
+        }
         context.insert(attachment)
 
-        XCTAssertEqual(obligation.attachments.count, 1)
-        XCTAssertEqual(obligation.attachments.first?.fileName, "policy.pdf")
+        XCTAssertEqual(obligation.attachments?.count, 1)
+        XCTAssertEqual(obligation.attachments?.first?.fileName, "policy.pdf")
     }
 }
