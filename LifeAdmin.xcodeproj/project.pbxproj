@@ -31,8 +31,10 @@
 		BD2737BD9D1E621CF223E8EF /* LifeAdminApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A34B1FE6C925B2DC3D0DB2D /* LifeAdminApp.swift */; };
 		C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8351E1044BA4508BD2F9CE4A /* RecurrenceRule.swift */; };
 		CD8993AA5E44D85A2D38CF81 /* VaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2194A07D02F601A3DC0F6F64 /* VaultView.swift */; };
+		D6336A4A3EB8E02BE2CCDD95 /* AttachmentGridItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7E4FC92C9357B65A12EBF25 /* AttachmentGridItem.swift */; };
 		D63D4FC9556B3C92F2C31E07 /* ObligationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD986FD69833A88782DCD82 /* ObligationEditorView.swift */; };
 		DC5937EDBCC71DDE88575D61 /* ObligationTimelineCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97354ED8EF1989EB6D2F3243 /* ObligationTimelineCard.swift */; };
+		E140F44B835951E8B9EB937E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E39CC1F8B232BB4DA57589 /* SettingsView.swift */; };
 		E8CAFEF2AF415D85E3D272D0 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE001B68A90B4753ED8972AF /* TimelineView.swift */; };
 		E94BF000B1BFB8A381608AFD /* ObligationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71583E4E11E2C2773E49D355 /* ObligationDetailView.swift */; };
 /* End PBXBuildFile section */
@@ -69,6 +71,7 @@
 		8FDA9AE085FF5A6D9E5813C3 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		97354ED8EF1989EB6D2F3243 /* ObligationTimelineCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObligationTimelineCard.swift; sourceTree = "<group>"; };
 		9A171DA745872407C05B541B /* CostLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostLabel.swift; sourceTree = "<group>"; };
+		A7E4FC92C9357B65A12EBF25 /* AttachmentGridItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentGridItem.swift; sourceTree = "<group>"; };
 		B60B5374FBA7943E79A3D81B /* CompletionRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompletionRecord.swift; sourceTree = "<group>"; };
 		B8044142CC8EC5D276814E6C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BFC99131CDE8A2B2B020055B /* Obligation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Obligation.swift; sourceTree = "<group>"; };
@@ -76,6 +79,7 @@
 		CC6487027652D3600878B765 /* AttachmentServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentServiceTests.swift; sourceTree = "<group>"; };
 		CE001B68A90B4753ED8972AF /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
 		D44766F0E6AF110597F8AC76 /* MonthGroupHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthGroupHeader.swift; sourceTree = "<group>"; };
+		D8E39CC1F8B232BB4DA57589 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		E17AED040B980A1AACF962B5 /* NotificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceTests.swift; sourceTree = "<group>"; };
 		E191234851C1F3B13B89A68F /* LifeAdmin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LifeAdmin.entitlements; sourceTree = "<group>"; };
 		E9D3F05D5BA894457FF36DAF /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
@@ -153,6 +157,7 @@
 		C4D4CE372064660D1B8B1711 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				D8E39CC1F8B232BB4DA57589 /* SettingsView.swift */,
 			);
 			path = Settings;
 			sourceTree = "<group>";
@@ -189,6 +194,7 @@
 		F158DA85767E1054B4EA0CB4 /* Vault */ = {
 			isa = PBXGroup;
 			children = (
+				A7E4FC92C9357B65A12EBF25 /* AttachmentGridItem.swift */,
 				2194A07D02F601A3DC0F6F64 /* VaultView.swift */,
 			);
 			path = Vault;
@@ -303,6 +309,7 @@
 			files = (
 				0409CDADB6227E7CCB496672 /* AdminLoadCard.swift in Sources */,
 				559883309249342A22212A74 /* Attachment.swift in Sources */,
+				D6336A4A3EB8E02BE2CCDD95 /* AttachmentGridItem.swift in Sources */,
 				4BB4DB4437B4F6D54E113FCD /* AttachmentService.swift in Sources */,
 				A3A515669D1C884E342724C3 /* BiometricService.swift in Sources */,
 				328E45A0CD489E21EE61845D /* CategoryBadge.swift in Sources */,
@@ -322,6 +329,7 @@
 				DC5937EDBCC71DDE88575D61 /* ObligationTimelineCard.swift in Sources */,
 				C9D67F9431ACEE3B4D379237 /* RecurrenceRule.swift in Sources */,
 				0120BD86B8678F8EE291A94B /* RecurrenceService.swift in Sources */,
+				E140F44B835951E8B9EB937E /* SettingsView.swift in Sources */,
 				E8CAFEF2AF415D85E3D272D0 /* TimelineView.swift in Sources */,
 				CD8993AA5E44D85A2D38CF81 /* VaultView.swift in Sources */,
 			);

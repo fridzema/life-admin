@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import PhotosUI
 
 struct ObligationEditorView: View {
     @Environment(\.modelContext) private var modelContext
@@ -17,6 +18,9 @@ struct ObligationEditorView: View {
     @State private var costString = ""
     @State private var notes = ""
     @State private var reminderOffsets: Set<Int> = [30, 7, 1]
+    @State private var showingDocumentPicker = false
+    @State private var showingCamera = false
+    @State private var selectedPhotoItem: PhotosPickerItem?
 
     private var isEditing: Bool { obligation != nil }
 
@@ -63,6 +67,39 @@ struct ObligationEditorView: View {
                 Section("Notes") {
                     TextEditor(text: $notes)
                         .frame(minHeight: 60)
+                }
+
+                Section("Attachments") {
+                    if let obligation, !obligation.attachments.isEmpty {
+                        ForEach(obligation.attachments) { attachment in
+                            Label(attachment.fileName, systemImage: attachment.fileType == "pdf" ? "doc.fill" : "photo.fill")
+                        }
+                    }
+
+                    Menu("Add Attachment") {
+                        Button {
+                            showingDocumentPicker = true
+                        } label: {
+                            Label("Import File", systemImage: "doc.badge.plus")
+                        }
+
+                        PhotosPicker(
+                            selection: $selectedPhotoItem,
+                            matching: .images
+                        ) {
+                            Label("Choose Photo", systemImage: "photo.on.rectangle")
+                        }
+                    }
+                }
+                .fileImporter(
+                    isPresented: $showingDocumentPicker,
+                    allowedContentTypes: [.pdf, .image],
+                    allowsMultipleSelection: false
+                ) { result in
+                    handleFileImport(result)
+                }
+                .onChange(of: selectedPhotoItem) { _, item in
+                    if let item { handlePhotoSelection(item) }
                 }
 
                 Section("Reminders") {
@@ -129,6 +166,57 @@ struct ObligationEditorView: View {
 
         NotificationService.scheduleNotifications(for: target)
         dismiss()
+    }
+
+    private func handleFileImport(_ result: Result<[URL], Error>) {
+        guard case .success(let urls) = result, let url = urls.first else { return }
+        guard let obligation else { return }
+
+        guard url.startAccessingSecurityScopedResource() else { return }
+        defer { url.stopAccessingSecurityScopedResource() }
+
+        do {
+            let storedPath = try AttachmentService.storeFile(from: url, for: obligation.id)
+            let attachment = Attachment(
+                fileName: url.lastPathComponent,
+                fileType: AttachmentService.fileType(for: url.lastPathComponent),
+                storedPath: storedPath
+            )
+            attachment.obligation = obligation
+            obligation.attachments.append(attachment)
+            modelContext.insert(attachment)
+        } catch {
+            // File import failed silently for MVP
+        }
+    }
+
+    private func handlePhotoSelection(_ item: PhotosPickerItem) {
+        guard let obligation else { return }
+
+        Task {
+            guard let data = try? await item.loadTransferable(type: Data.self) else { return }
+            let fileName = "photo-\(Date().timeIntervalSince1970).jpg"
+            let tempURL = FileManager.default.temporaryDirectory.appendingPathComponent(fileName)
+            try? data.write(to: tempURL)
+
+            await MainActor.run {
+                do {
+                    let storedPath = try AttachmentService.storeFile(from: tempURL, for: obligation.id)
+                    let attachment = Attachment(
+                        fileName: fileName,
+                        fileType: "jpg",
+                        storedPath: storedPath
+                    )
+                    attachment.obligation = obligation
+                    obligation.attachments.append(attachment)
+                    modelContext.insert(attachment)
+                } catch {
+                    // Photo import failed silently for MVP
+                }
+                try? FileManager.default.removeItem(at: tempURL)
+            }
+        }
+        selectedPhotoItem = nil
     }
 }
 

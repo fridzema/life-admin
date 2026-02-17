@@ -15,6 +15,10 @@ struct LifeAdminApp: App {
                     }
                 }
         }
-        .modelContainer(for: Obligation.self)
+        .modelContainer(for: [
+            Obligation.self,
+            Attachment.self,
+            CompletionRecord.self
+        ])
     }
 }

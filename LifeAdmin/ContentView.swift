@@ -23,6 +23,13 @@ struct ContentView: View {
             .tabItem {
                 Label("Vault", systemImage: "lock.doc")
             }
+
+            NavigationStack {
+                SettingsView()
+            }
+            .tabItem {
+                Label("Settings", systemImage: "gear")
+            }
         }
     }
 }
