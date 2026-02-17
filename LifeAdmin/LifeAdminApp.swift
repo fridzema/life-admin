@@ -1,4 +1,5 @@
 import SwiftUI
+import SwiftData
 
 @main
 struct LifeAdminApp: App {
@@ -6,5 +7,6 @@ struct LifeAdminApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Obligation.self)
     }
 }
