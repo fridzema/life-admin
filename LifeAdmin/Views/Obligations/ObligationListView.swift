@@ -9,6 +9,7 @@ struct ObligationListView: View {
     @State private var selectedCategory: ObligationCategory?
     @State private var showingEditor = false
     @State private var obligationToEdit: Obligation?
+    @State private var obligationToDelete: Obligation?
 
     private var filtered: [Obligation] {
         obligations.filter { obligation in
@@ -28,7 +29,7 @@ struct ObligationListView: View {
                 }
                 .swipeActions(edge: .trailing, allowsFullSwipe: false) {
                     Button(role: .destructive) {
-                        deleteObligation(obligation)
+                        obligationToDelete = obligation
                     } label: {
                         Label("Delete", systemImage: "trash")
                     }
@@ -88,6 +89,20 @@ struct ObligationListView: View {
                 )
             }
         }
+        .confirmationDialog(
+            "Delete Obligation",
+            isPresented: Binding(
+                get: { obligationToDelete != nil },
+                set: { if !$0 { obligationToDelete = nil } }
+            ),
+            presenting: obligationToDelete
+        ) { obligation in
+            Button("Delete \"\(obligation.title)\"", role: .destructive) {
+                deleteObligation(obligation)
+            }
+        } message: { _ in
+            Text("This cannot be undone.")
+        }
     }
 
     private func deleteObligation(_ obligation: Obligation) {
@@ -96,9 +111,11 @@ struct ObligationListView: View {
     }
 
     private func completeObligation(_ obligation: Obligation) {
-        let generator = UIImpactFeedbackGenerator(style: .medium)
-        generator.impactOccurred()
-        RecurrenceService.completeObligation(obligation)
+        let generator = UINotificationFeedbackGenerator()
+        generator.notificationOccurred(.success)
+        withAnimation {
+            RecurrenceService.completeObligation(obligation)
+        }
         NotificationService.scheduleNotifications(for: obligation)
     }
 }
